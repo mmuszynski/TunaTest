@@ -1,0 +1,24 @@
+{
+  "originHash" : "4dfd94ecb108ed1548afb5b1c0ebb01073a390242b8e71ff52204f4700361daa",
+  "pins" : [
+    {
+      "identity" : "music",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:mmuszynski/Music.git",
+      "state" : {
+        "revision" : "cd8fffed39fb1be03364f6148b637de119e95a33",
+        "version" : "1.0.5"
+      }
+    },
+    {
+      "identity" : "svgparser",
+      "kind" : "remoteSourceControl",
+      "location" : "git@bitbucket.org:mmuszynski/svgparser.git",
+      "state" : {
+        "revision" : "f352a65061f3363d5f4ad60b58dae81df4d20830",
+        "version" : "0.0.15"
+      }
+    }
+  ],
+  "version" : 3
+}
